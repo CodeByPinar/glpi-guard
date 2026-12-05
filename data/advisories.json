@@ -1,7 +1,191 @@
 {
-    "generated": "2026-11-08",
+    "generated": "2026-12-05",
     "source": "GitHub Security Advisories",
     "glpi": [
+        {
+            "id": "GHSA-j3cm-j5hw-46rq",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Stored XSS in dashboards",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-j3cm-j5hw-46rq",
+            "affected": [
+                {
+                    "range": ">= 9.5.0, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-7m66-46gc-99x2",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Stored XSS on VLAN",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-7m66-46gc-99x2",
+            "affected": [
+                {
+                    "range": ">= 11.0.0, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-h3fh-q9v9-9qrh",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Reflected XSS in form header",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-h3fh-q9v9-9qrh",
+            "affected": [
+                {
+                    "range": ">= 11.0.0, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-wjrp-39rv-xmx4",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Ticket category reflected XSS",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-wjrp-39rv-xmx4",
+            "affected": [
+                {
+                    "range": ">= 10.0.1, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-ph52-g6vm-76gv",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Reflected XSS in users authorization list",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-ph52-g6vm-76gv",
+            "affected": [
+                {
+                    "range": ">= 11.0.0, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-c3jp-9v77-cfx9",
+            "cve": null,
+            "severity": "high",
+            "cvss": null,
+            "summary": "Privilege escalation by entity administrator",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-c3jp-9v77-cfx9",
+            "affected": [
+                {
+                    "range": ">= 0.68, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-x3fr-83qm-c3w5",
+            "cve": "CVE-2026-133468",
+            "severity": "critical",
+            "cvss": null,
+            "summary": "External authentication bypass",
+            "published": "2026-11-30",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-x3fr-83qm-c3w5",
+            "affected": [
+                {
+                    "range": ">= 0.71, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "GHSA-vvrg-vxmj-qhph",
+            "cve": null,
+            "severity": "medium",
+            "cvss": null,
+            "summary": "Administrator account deactivation by unauthorized user",
+            "published": "2026-11-16",
+            "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-vvrg-vxmj-qhph",
+            "affected": [
+                {
+                    "range": ">= 0.70, < 12.0.0",
+                    "patched": [
+                        "11.0.12"
+                    ]
+                },
+                {
+                    "range": ">= 12.0.0",
+                    "patched": [
+                        "12.0.1"
+                    ]
+                }
+            ]
+        },
         {
             "id": "GHSA-47mc-679g-2jrv",
             "cve": null,
@@ -235,7 +419,7 @@
             "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-753w-2942-4pxm",
             "affected": [
                 {
-                    "range": ">= 11.0.8",
+                    "range": "From 11.0.0 until 11.0.8",
                     "patched": [
                         "11.0.9"
                     ]
@@ -381,7 +565,7 @@
         },
         {
             "id": "GHSA-h34m-gqcf-25cp",
-            "cve": null,
+            "cve": "CVE-2026-128078",
             "severity": "medium",
             "cvss": null,
             "summary": "Unexpected access to followups/tasks/solutions generated from templates",
@@ -3897,6 +4081,40 @@
         "genericobject": {
             "repo": "pluginsGLPI/genericobject",
             "advisories": [
+                {
+                    "id": "GHSA-q5rg-ghpp-92cp",
+                    "cve": null,
+                    "severity": "high",
+                    "cvss": null,
+                    "summary": "Unauthenticated SQL injection",
+                    "published": "2026-11-16",
+                    "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-q5rg-ghpp-92cp",
+                    "affected": [
+                        {
+                            "range": "2.14.15",
+                            "patched": [
+                                "2.14.16"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "GHSA-5wjf-f35v-r98r",
+                    "cve": null,
+                    "severity": "critical",
+                    "cvss": null,
+                    "summary": "Unauthenticated Remote Code Execution via SQL Injection",
+                    "published": "2026-11-16",
+                    "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-5wjf-f35v-r98r",
+                    "affected": [
+                        {
+                            "range": "2.14.15",
+                            "patched": [
+                                "2.14.16"
+                            ]
+                        }
+                    ]
+                },
                 {
                     "id": "GHSA-6r3j-74pf-v7q5",
                     "cve": "CVE-2026-52728",
